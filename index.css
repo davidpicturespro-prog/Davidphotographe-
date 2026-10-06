@@ -1,335 +1,474 @@
-/* GLOBAL */
+/* =====================================================
+   DAVID PHOTOGRAPHE — VERSION 2
+   ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #121212;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0d0d0d;
     color: #f5f5f5;
-    text-align: center;
-}
-
-/* HEADER */
-header {
-    padding: 50px 20px 20px;
-    background-color: #1c1c1c;
-}
-
-header h1 {
-    font-size: 3em;
-    margin: 0;
-    color: #ffffff;
-}
-
-/* PROFILE PIC */
-.profile-pic {
-    width: 200px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 50%;
-    margin-bottom: 20px;
-    border: 3px solid #25D366;
-}
-
-/* BIO */
-.bio {
-    max-width: 800px;
-    margin: 40px auto;
-    font-size: 1.2em;
     line-height: 1.6;
 }
 
-/* SERVICES */
-.services {
-    max-width: 1000px;
-    margin: 50px auto;
+/* =====================================================
+   NAVIGATION
+   ===================================================== */
+
+.navbar {
+    width: 100%;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(13, 13, 13, 0.95);
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    color: #25d366;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #25d366;
+}
+
+/* =====================================================
+   HERO
+   ===================================================== */
+
+.hero {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #202020 0%, #0d0d0d 60%);
     text-align: center;
 }
 
-.services h2 {
-    font-size: 2.5em;
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+    padding: 80px 20px 100px;
+}
+
+.profile-pic {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #25d366;
+    padding: 4px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 35px rgba(37, 211, 102, 0.25);
+}
+
+.hero h1 {
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 1;
     margin-bottom: 30px;
     color: #ffffff;
-    border-bottom: 2px solid #25D366;
-    display: inline-block;
-    padding-bottom: 10px;
 }
 
-.service-list {
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 1.2rem;
+    color: #cccccc;
+}
+
+/* =====================================================
+   BOUTONS
+   ===================================================== */
+
+.hero-buttons,
+.contact-buttons {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
-}
-
-.service-item {
-    background-color: #1c1c1c;
-    padding: 20px;
-    border-radius: 15px;
-    width: 220px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
-    transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.service-item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 15px rgba(0,0,0,0.7);
-}
-
-.service-item h3 {
-    margin-top: 0;
-    color: #25D366;
-}
-
-.service-item p {
-    font-size: 1em;
-    line-height: 1.4;
-    color: #f0f0f0;
-}
-
-/* CONTACT BUTTONS */
-.contact {
-    margin: 30px 0;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .btn {
     display: inline-block;
-    margin: 10px;
-    padding: 15px 25px;
-    text-decoration: none;
-    font-size: 1.1em;
-    border-radius: 10px;
-    transition: 0.3s;
-}
-
-.whatsapp {
-    background-color: #25D366;
-    color: white;
-}
-
-.whatsapp:hover {
-    background-color: #1ebe5d;
-}
-
-.email {
-    background-color: #DD4B39;
-    color: white;
-}
-
-.email:hover {
-    background-color: #c43b2c;
-}
-
-/* FOOTER */
-footer {
-    padding: 20px;
-    background-color: #1c1c1c;
-    font-size: 0.9em;
-    color: #cccccc;
-}<!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Flyer David Photographe</title>
-<style>
-  body {
-    margin: 0;
-    font-family: 'Arial', sans-serif;
-    background: #1a1a1a;
-    color: #fff;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-  }
-  .flyer {
-    background: linear-gradient(135deg, #222, #444);
-    border-radius: 20px;
-    padding: 40px;
-    text-align: center;
-    width: 350px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
-  }
-  .flyer h1 {
-    font-size: 28px;
-    margin-bottom: 10px;
-    color: #ffd700;
-  }
-  .flyer p {
-    font-size: 16px;
-    line-height: 1.5;
-    margin-bottom: 20px;
-  }
-  .flyer .services {
-    text-align: left;
-    margin-bottom: 20px;
-  }
-  .flyer .services li {
-    margin-bottom: 5px;
-  }
-  .flyer a.button {
-    display: inline-block;
-    background: #ffd700;
-    color: #1a1a1a;
-    padding: 12px 25px;
-    border-radius: 10px;
+    padding: 14px 25px;
+    border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
-    transition: background 0.3s;
-  }
-  .flyer a.button:hover {
-    background: #e6c200;
-  }
-</style>
-</head>
-<body>
-<div class="flyer">
-  <h1>📸 David Photographe</h1>
-  <p>Capturez vos moments précieux avec passion et style. Portraits, événements et séances créatives.</p>
-  
-  <ul class="services">
-    <li>• Portraits individuels et familiaux</li>
-    <li>• Mariages et événements spéciaux</li>
-    <li>• Séances créatives et artistiques</li>
-  </ul>
+    color: #ffffff;
+    background: #25d366;
+    transition: 0.3s ease;
+}
 
-  <p>Contactez-moi dès maintenant :</p>
-  <p>📞 WhatsApp : +243 833398095</p>
-  
-  <a href="https://daviphotographe.com" class="button" target="_blank">Visitez mon site</a>
-</div>
-</body>
-</html>.gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.25);
+}
+
+.hero-buttons .btn:last-child {
+    background: transparent;
+    border: 1px solid #25d366;
+}
+
+/* =====================================================
+   SECTIONS
+   ===================================================== */
+
+section {
+    padding: 90px 6%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #25d366;
+    margin: 12px auto 40px;
+}
+
+/* =====================================================
+   À PROPOS
+   ===================================================== */
+
+.bio {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+}
+
+.bio p {
+    color: #cccccc;
+    font-size: 1.1rem;
+}
+
+/* =====================================================
+   SERVICES
+   ===================================================== */
+
+.services {
+    background: #111111;
+}
+
+.service-list {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-item {
+    background: #1a1a1a;
+    padding: 30px 20px;
+    border: 1px solid #292929;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-8px);
+    border-color: #25d366;
+}
+
+.service-item h3 {
+    color: #25d366;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.service-item p {
+    color: #bbbbbb;
+    font-size: 0.95rem;
+}
+
+/* =====================================================
+   PORTFOLIO
+   ===================================================== */
+
+.portfolio {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-description {
+    text-align: center;
+    color: #aaaaaa;
+    margin-bottom: 35px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 18px;
+    background: #181818;
 }
 
 .gallery img {
-  width: 100%;
-  height: 150px;
-  object-fit: cover;
-  border-radius: 10px;
-}.profil-box {
-  text-align: center;
-  margin: 15px;
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* =====================================================
+   PROFILS
+   ===================================================== */
+
+.profiles {
+    background: #111111;
+}
+
+.profil-container {
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.profil-box {
+    text-align: center;
 }
 
 .profil {
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  object-fit: cover;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #25d366;
 }
 
 .profil-box p {
-  margin-top: 8px;
-  font-size: 14px;
-  font-weight: bold;
-}.profil-container {
-  display: flex;
-  gap: 10px;
-}
- video, iframe {
-  border-radius: 10px;
-  margin: 10px;
-}.video-container {
-  position: relative;
-  padding-bottom: 56.25%; /* ratio 16:9 */
-  height: 0;
-  overflow: hidden;
-  max-width: 100%;
+    margin-top: 10px;
+    color: #dddddd;
 }
 
-.video-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-}.video-container {
-  margin: 20px auto;
-  max-width: 600px;
-  opacity: 0;                 /* invisible au départ */
-  transform: translateY(20px); /* léger décalage vers le bas */
-  animation: fadeInUp 1s forwards; /* animation */
+/* =====================================================
+   VIDÉOS
+   ===================================================== */
+
+.videos {
+    background: #0d0d0d;
+    text-align: center;
 }
 
-@keyframes fadeInUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}/* Couleur de fond et texte */
-body {
-  font-family: Arial, sans-serif;
-  background-color: #1e1e1e; /* fond sombre */
-  color: #ffffff;            /* texte blanc */
-  margin: 0;
-  padding: 20px;
-  text-align: center;
+.videos > p {
+    color: #aaaaaa;
+    margin-bottom: 25px;
 }
 
-/* Titre principal */
-h1 {
-  color: #ffcc00; /* couleur jaune pour le titre */
-  margin-bottom: 30px;
-}
-
-/* Grille responsive pour vidéos */
-.video-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
-  justify-items: center;
-  align-items: start;
-}
-
-/* Conteneur vidéo avec animation fade-in */
-.video-container {
-  width: 100%;
-  max-width: 600px;
-  opacity: 0;
-  transform: translateY(20px);
-  animation: fadeInUp 1s forwards;
-}
-
-/* Animation fade-in */
-@keyframes fadeInUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Style des vidéos */
-video {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
-  cursor: pointer; /* curseur main pour cliquer */
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-/* Zoom léger au survol */
-video:hover {
-  transform: scale(1.05);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.7);
-}
-
-/* Bouton YouTube */
 .youtube-button {
-  display: inline-block;
-  padding: 10px 20px;
-  margin: 20px 0 40px 0;
-  background-color: #ff0000;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
-  font-weight: bold;
-  transition: background-color 0.3s;
+    display: inline-block;
+    background: #ff0000;
+    color: #ffffff;
+    padding: 13px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 40px;
+    transition: 0.3s;
 }
 
 .youtube-button:hover {
-  background-color: #cc0000;
+    background: #cc0000;
+    transform: translateY(-3px);
 }
+
+.video-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.video-container {
+    overflow: hidden;
+    border-radius: 15px;
+    background: #181818;
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* =====================================================
+   CONTACT
+   ===================================================== */
+
+.contact {
+    text-align: center;
+    background: #111111;
+}
+
+.contact > p {
+    color: #aaaaaa;
+    margin-bottom: 30px;
+}
+
+.whatsapp {
+    background: #25d366;
+}
+
+.email {
+    background: #e74c3c;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: #080808;
+    border-top: 1px solid #222;
+    color: #888888;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 10px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+
+    .hero-content {
+        padding-top: 55px;
+    }
+
+    .profile-pic {
+        width: 190px;
+        height: 190px;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .service-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 350px;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================================
+   PETITS TÉLÉPHONES
+   ===================================================== */
+
+@media (max-width: 500px) {
+
+    section {
+        padding: 65px 18px;
+    }
+
+    section h2 {
+        font-size: 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .profile-pic {
+        width: 175px;
+        height: 175px;
+    }
+
+    .service-list {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 300px;
+    }
+
+    .hero-buttons,
+    .contact-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        text-align: center;
+    }
+        }
