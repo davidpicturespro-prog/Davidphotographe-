@@ -1,39 +1,407 @@
+
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="David Photographe à Kikwit et Kinshasa en RDC. Photographie, portraits, mariages, anniversaires, événements et vidéos professionnelles.">
-    <meta name="keywords" content="David Photographe, photographe Kikwit, photographe Kinshasa, photographie RDC, mariage, shooting photo">
-    <meta name="author" content="David Photographe">
-    <meta name="google-site-verification" content="jddDGPCCtI71GtbSe1Mu8XdPImXrXGrcQFVeY6K4uHw">
+<title>DAVID PHOTOGRAPHE | Kikwit & Kinshasa</title>
 
-    <meta property="og:title" content="David Photographe">
-    <meta property="og:description" content="Immortalisez vos meilleurs moments avec David Photographe.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://daviphotographe.vercel.app">
+<meta name="description" content="David Photographe : photographie, portraits, mariages, événements et vidéos à Kikwit et Kinshasa en RDC.">
+<meta name="author" content="David Photographe">
+<meta name="google-site-verification" content="jddDGPCCtI71GtbSe1Mu8XdPImXrXGrcQFVeY6K4uHw">
 
-    <title>David Photographe | Photographe professionnel en RDC</title>
+<link rel="stylesheet" href="index.css">
 
-    <link rel="stylesheet" href="index.css">
+<style>
+:root {
+    --black: #080808;
+    --gold: #d4af37;
+    --white: #ffffff;
+    --gray: #bdbdbd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #080808;
+    border-bottom: 1px solid #3c3217;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #080808, #191407, #080808);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+h2 span {
+    color: var(--gold);
+}
+
+.hero-content > p:not(.hero-subtitle) {
+    color: var(--gray);
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-location {
+    color: var(--gold) !important;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    margin: 10px 5px;
+    background: var(--gold);
+    color: #080808;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+}
+
+.section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.section-description {
+    color: var(--gray);
+    margin-bottom: 35px;
+}
+
+.bio p,
+.contact p {
+    max-width: 850px;
+    margin: 12px auto;
+    color: var(--gray);
+}
+
+.services {
+    background: #111;
+}
+
+.service-list,
+.why-list,
+.process-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.service-item,
+.process-list article {
+    background: #191919;
+    border: 1px solid #39301a;
+    padding: 30px 22px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.service-item:hover,
+.process-list article:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.service-item h3,
+.process-list h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.service-item p,
+.process-list p {
+    color: var(--gray);
+}
+
+.why-list p {
+    padding: 18px;
+    background: #191919;
+    border: 1px solid #39301a;
+    border-radius: 8px;
+}
+
+.portfolio {
+    background: #111;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid #39301a;
+    background: #191919;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.06);
+}
+
+.videos {
+    background: #080808;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.video-container video {
+    width: 100%;
+    border-radius: 8px;
+    background: #191919;
+}
+
+.process-list article {
+    text-align: left;
+}
+
+.faq {
+    background: #111;
+}
+
+.faq details {
+    max-width: 750px;
+    margin: 12px auto;
+    padding: 18px;
+    background: #191919;
+    border: 1px solid #39301a;
+    border-radius: 7px;
+    text-align: left;
+}
+
+.faq summary {
+    color: var(--gold);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.faq details p {
+    color: var(--gray);
+    margin-top: 12px;
+}
+
+.contact {
+    background: linear-gradient(135deg, #171205, #080808);
+}
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 35px auto;
+}
+
+.contact-btn {
+    display: inline-block;
+    min-width: 145px;
+    padding: 15px 22px;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.contact-btn:hover {
+    transform: translateY(-5px);
+    opacity: .85;
+}
+
+.whatsapp {
+    background: #25D366;
+}
+
+.youtube {
+    background: #FF0000;
+}
+
+.gmail {
+    background: #D4AF37;
+    color: #080808;
+}
+
+.facebook {
+    background: #1877F2;
+}
+
+.tiktok {
+    background: #222;
+    border: 1px solid white;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background: #050505;
+    border-top: 1px solid #39301a;
+    color: var(--gray);
+}
+
+footer span {
+    color: var(--gold);
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 75px 6%;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+}
+</style>
 </head>
 
 <body>
 
 <header>
-    <nav class="navbar">
-        <a href="#accueil" class="logo">DAVID <span>PHOTOGRAPHE</span></a>
+<nav class="navbar">
+    <a href="#accueil" class="logo">DAVID <span>PHOTOGRAPHE</span></a>
 
-        <div class="nav-links">
-            <a href="#accueil">Accueil</a>
-            <a href="#apropos">À propos</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#videos">Vidéos</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+    <div class="nav-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#videos">Vidéos</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 </header>
 
 <main>
@@ -45,16 +413,15 @@
         <h1>Bienvenue chez <span>David Photographe</span></h1>
 
         <p>
-            Nous transformons vos moments précieux en souvenirs
-            inoubliables grâce à des images de qualité et une créativité unique.
+            Chaque image raconte une histoire.
+            Nous capturons vos meilleurs moments pour en faire
+            des souvenirs inoubliables.
         </p>
 
-        <p class="hero-location">📍 Kikwit & Kinshasa, République démocratique du Congo</p>
+        <p class="hero-location">📍 Kikwit & Kinshasa, RDC</p>
 
-        <div class="hero-buttons">
-            <a href="#portfolio" class="btn">Découvrir mes photos</a>
-            <a href="#contact" class="btn btn-outline">Me contacter</a>
-        </div>
+        <a href="#portfolio" class="btn">Découvrir mes réalisations</a>
+        <a href="#contact" class="btn btn-outline">Me contacter</a>
     </div>
 </section>
 
@@ -67,88 +434,255 @@
     </p>
 
     <p>
-        Notre objectif est de capturer vos plus beaux moments avec passion,
-        créativité et professionnalisme. Chaque image raconte une histoire
-        et chaque événement mérite d'être immortalisé.
+        Notre passion est de transformer les instants ordinaires
+        en souvenirs extraordinaires. Nous accordons une attention
+        particulière à la qualité, à la créativité et aux détails.
     </p>
 
     <p>
-        Que ce soit pour un portrait, un mariage, un anniversaire,
-        une séance photo ou un événement spécial, nous mettons notre
-        savoir-faire à votre service.
+        Portraits, mariages, anniversaires, shootings, événements
+        et productions vidéo : nous sommes là pour raconter
+        votre histoire en images.
     </p>
 </section>
 
 <section id="services" class="section services">
     <h2>Nos <span>Services</span></h2>
-
-    <p class="section-description">
-        Découvrez nos prestations photographiques et audiovisuelles.
-    </p>
+    <p class="section-description">Des prestations adaptées à vos besoins.</p>
 
     <div class="service-list">
 
         <article class="service-item">
             <div class="service-icon">📸</div>
-            <h3>Photographie portrait</h3>
-            <p>
-                Des portraits individuels et professionnels pour mettre
-                en valeur votre personnalité.
-            </p>
+            <h3>Portraits</h3>
+            <p>Des portraits personnels et professionnels qui mettent en valeur votre image.</p>
         </article>
 
         <article class="service-item">
             <div class="service-icon">💍</div>
             <h3>Mariages</h3>
-            <p>
-                Immortalisation de vos cérémonies et des moments importants
-                de votre journée.
-            </p>
+            <p>Conservez les souvenirs de votre cérémonie et de vos moments précieux.</p>
         </article>
 
         <article class="service-item">
             <div class="service-icon">🎂</div>
             <h3>Anniversaires</h3>
-            <p>
-                Des souvenirs photographiques de vos anniversaires,
-                fêtes et célébrations.
-            </p>
+            <p>Des images pour garder un souvenir de vos fêtes et célébrations.</p>
         </article>
 
         <article class="service-item">
             <div class="service-icon">🎬</div>
             <h3>Événements</h3>
-            <p>
-                Couverture photo et vidéo de vos événements privés
-                et professionnels.
-            </p>
+            <p>Couverture photographique et vidéo de vos événements.</p>
         </article>
 
         <article class="service-item">
             <div class="service-icon">🏢</div>
-            <h3>Photographie studio</h3>
-            <p>
-                Des séances photo soignées pour vos besoins personnels
-                ou professionnels.
-            </p>
+            <h3>Studio photo</h3>
+            <p>Des séances photo adaptées à vos projets personnels et professionnels.</p>
         </article>
 
         <article class="service-item">
             <div class="service-icon">🎥</div>
-            <h3>Production vidéo</h3>
-            <p>
-                Création de vidéos et de contenus visuels pour vos projets
-                et vos événements.
-            </p>
+            <h3>Vidéographie</h3>
+            <p>Création de contenus vidéo pour vos souvenirs et vos projets.</p>
         </article>
 
         <article class="service-item">
             <div class="service-icon">✨</div>
-            <h3>Shooting photo</h3>
-            <p>
-                Des séances créatives adaptées à vos envies et à votre style.
-            </p>
+            <h3>Shooting</h3>
+            <p>Des séances créatives selon vos envies et votre style.</p>
         </article>
 
         <article class="service-item">
-            <div class="service-icon">🖼
+            <div class="service-icon">🖼️</div>
+            <h3>Retouche photo</h3>
+            <p>Amélioration et retouche de vos images avec soin.</p>
+        </article>
+
+    </div>
+</section>
+
+<section class="section why-us">
+    <h2>Pourquoi choisir <span>David Photographe ?</span></h2>
+
+    <div class="why-list">
+        <p>✓ Passion et créativité</p>
+        <p>✓ Attention aux détails</p>
+        <p>✓ Écoute de vos besoins</p>
+        <p>✓ Souvenirs de qualité</p>
+        <p>✓ Présence à Kikwit et Kinshasa</p>
+    </div>
+</section>
+
+<section id="portfolio" class="section portfolio">
+    <h2>Notre <span>Portfolio</span></h2>
+    <p class="section-description">Quelques réalisations photographiques.</p>
+
+    <div class="gallery">
+        <div class="gallery-item"><img src="images/DSC_0927.jpg" alt="Photographie David Photographe" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/DSC_0929.jpg" alt="Portrait photographique" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/DSC_0955.jpg" alt="Séance photo" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/IMG-20261016-WA0031.jpg" alt="Réalisation photographique" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/IMG-20261016-WA0032.jpg" alt="Portrait" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/IMG-20261016-WA0035.jpg" alt="Photographie événementielle" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/_DSC2987.jpg" alt="Séance photographie" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/_DSC3138.jpg" alt="Portrait professionnel" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/_DSC4924.jpg" alt="Photographie artistique" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/_DSC4993.jpg" alt="Shooting photo" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/_DSC4998.jpg" alt="Photographie studio" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/file_000000005994820aafb7d022dab07bba%20(1)_094308.jpg" alt="Réalisation photo" loading="lazy"></div>
+        <div class="gallery-item"><img src="images/file_00000000eee081f4b9d328154060a646_094312.jpg" alt="Portrait photographique" loading="lazy"></div>
+    </div>
+</section>
+
+<section id="videos" class="section videos">
+    <h2>Nos <span>Vidéos</span></h2>
+    <p class="section-description">Découvrez nos réalisations audiovisuelles.</p>
+
+    <div class="video-grid">
+        <div class="video-container">
+            <video controls preload="metadata">
+                <source src="video1.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-container">
+            <video controls preload="metadata">
+                <source src="video2.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-container">
+            <video controls preload="metadata">
+                <source src="video3.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="video-container">
+            <video controls preload="metadata">
+                <source src="video4.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <a href="https://www.youtube.com/@DavidMombela-u6k"
+       class="contact-btn youtube"
+       target="_blank"
+       rel="noopener noreferrer">
+        ▶ Voir ma chaîne YouTube
+    </a>
+</section>
+
+<section class="section process">
+    <h2>Comment <span>travailler avec nous ?</span></h2>
+
+    <div class="process-list">
+        <article>
+            <h3>01. Contactez-nous</h3>
+            <p>Présentez-nous votre projet et vos attentes.</p>
+        </article>
+
+        <article>
+            <h3>02. Organisons votre séance</h3>
+            <p>Nous discutons ensemble des détails de votre prestation.</p>
+        </article>
+
+        <article>
+            <h3>03. Immortalisons vos moments</h3>
+            <p>Nous réalisons vos photos et vidéos avec passion.</p>
+        </article>
+    </div>
+</section>
+
+<section class="section faq">
+    <h2>Questions <span>fréquentes</span></h2>
+
+    <details>
+        <summary>Dans quelles villes travaillez-vous ?</summary>
+        <p>Nous proposons nos services à Kikwit et Kinshasa, en RDC.</p>
+    </details>
+
+    <details>
+        <summary>Comment réserver une séance photo ?</summary>
+        <p>Contactez-nous directement sur WhatsApp.</p>
+    </details>
+
+    <details>
+        <summary>Proposez-vous des photos et des vidéos ?</summary>
+        <p>Oui, nous proposons des prestations photographiques et audiovisuelles.</p>
+    </details>
+
+    <details>
+        <summary>Comment découvrir vos réalisations ?</summary>
+        <p>Consultez notre portfolio et notre chaîne YouTube.</p>
+    </details>
+</section>
+
+<section id="contact" class="section contact">
+    <h2>Restons <span>en contact</span></h2>
+
+    <p>
+        Pour une réservation, une collaboration ou une demande d'information,
+        retrouvez David Photographe sur nos différentes plateformes.
+    </p>
+
+    <div class="contact-buttons">
+
+        <a href="https://wa.me/243981713563"
+           class="contact-btn whatsapp"
+           target="_blank"
+           rel="noopener noreferrer">
+            ☎ WhatsApp
+        </a>
+
+        <a href="https://www.youtube.com/@DavidMombela-u6k"
+           class="contact-btn youtube"
+           target="_blank"
+           rel="noopener noreferrer">
+            ▶ YouTube
+        </a>
+
+        <a href="mailto:davidpicturespro@gmail.com"
+           class="contact-btn gmail">
+            ✉ Gmail
+        </a>
+
+        <a href="https://www.facebook.com/davidpicturepro"
+           class="contact-btn facebook"
+           target="_blank"
+           rel="noopener noreferrer">
+            f Facebook
+        </a>
+
+        <a href="https://www.tiktok.com/@davidmombela243"
+           class="contact-btn tiktok"
+           target="_blank"
+           rel="noopener noreferrer">
+            ♪ TikTok
+        </a>
+
+        <a href="https://www.instagram.com/davidpicturepro"
+           class="contact-btn instagram"
+           target="_blank"
+           rel="noopener noreferrer">
+            ◎ Instagram
+        </a>
+
+    </div>
+
+    <p>📍 Kikwit & Kinshasa, République démocratique du Congo</p>
+    <p>📧 davidpicturespro@gmail.com</p>
+    <p>📱 +243 982 713 563</p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 <span>DAVID PHOTOGRAPHE</span> — Tous droits réservés.</p>
+    <p>La photographie, l'art de conserver vos meilleurs souvenirs.</p>
+</footer>
+
+</body>
+</html>
+```
