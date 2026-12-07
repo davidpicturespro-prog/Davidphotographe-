@@ -1,0 +1,20 @@
+
+{
+  "id": "/",
+  "name": "DAVID PHOTOGRAPHE",
+  "short_name": "David Photo",
+  "description": "Découvrez les réalisations de David Photographe : portraits, mariages, shootings et événements à Kikwit et Kinshasa, RDC.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101010",
+  "theme_color": "#D4AF37",
+  "icons": [
+    {
+      "src": "/logo-david.png.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
