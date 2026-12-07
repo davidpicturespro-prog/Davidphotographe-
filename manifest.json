@@ -11,7 +11,7 @@
   "theme_color": "#D4AF37",
   "icons": [
     {
-      "src": "/logo-david.png.png",
+      "src": "/logo-david.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
